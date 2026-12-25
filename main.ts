@@ -104,3 +104,5 @@ await runBot({
     return orders;
   },
 });
+
+// Revision note: caps and exits above stay deliberately lean for the wall budget.
